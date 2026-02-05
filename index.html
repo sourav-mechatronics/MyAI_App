@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyAI App Controls</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div>
+          <p class="app__eyebrow">MyAI App</p>
+          <h1>Control Center</h1>
+          <p class="app__subtitle">Manage your experience with quick controls.</p>
+        </div>
+        <button class="status-pill" type="button" aria-live="polite">
+          Status: <span id="power-status">Off</span>
+        </button>
+      </header>
+
+      <section class="panel" aria-labelledby="power-controls">
+        <div class="panel__header">
+          <h2 id="power-controls">Power</h2>
+          <p>Switch the system on or off.</p>
+        </div>
+        <div class="button-row">
+          <button class="btn btn--primary" id="power-on" type="button">Power On</button>
+          <button class="btn btn--outline" id="power-off" type="button">Power Off</button>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="sound-controls">
+        <div class="panel__header">
+          <h2 id="sound-controls">Sound</h2>
+          <p>Adjust output volume instantly.</p>
+        </div>
+        <div class="button-row">
+          <button class="btn btn--ghost" id="sound-down" type="button">Sound Down</button>
+          <button class="btn btn--primary" id="sound-up" type="button">Sound Up</button>
+        </div>
+        <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35">
+          <div class="meter__fill" id="sound-meter" style="width: 35%"></div>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="navigation-controls">
+        <div class="panel__header">
+          <h2 id="navigation-controls">Navigation</h2>
+          <p>Move through your app sections.</p>
+        </div>
+        <div class="button-grid">
+          <button class="btn btn--ghost" type="button">Back</button>
+          <button class="btn btn--outline" type="button">Home</button>
+          <button class="btn btn--ghost" type="button">Forward</button>
+          <button class="btn btn--primary" type="button">Menu</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
